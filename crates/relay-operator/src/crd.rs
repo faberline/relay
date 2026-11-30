@@ -175,9 +175,10 @@ pub fn crd_yaml() -> String {
     service_k8s::crd::quote_yaml_1_1_boolean_like_strings(&yaml)
 }
 
-/// `service_backup::ScheduledBackupPolicy` derives `schemars` 0.8 in `core`
-/// v0.5.3, while the CRD derive uses `schemars` 1. Describe its flat
-/// `schedule`, `destination` and `retentionSecs` fields here by hand.
+/// `service_backup::ScheduledBackupPolicy` derives `schemars` 1 since `core`
+/// v0.5.4, the same version as the CRD derive. The flat `schedule`,
+/// `destination` and `retentionSecs` fields are still described here by
+/// hand so the CRD keeps its flat shape.
 fn scheduled_backup_policy_schema(_: &mut schemars::SchemaGenerator) -> schemars::Schema {
     schemars::json_schema!({
         "type": "object",
