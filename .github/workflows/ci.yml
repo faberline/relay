@@ -81,7 +81,7 @@ jobs:
       - name: Security check (S10, warning only)
         continue-on-error: true
         run: |
-          cargo install --locked --git https://github.com/faberline/aw --rev 4418dec403edb539db4385418c78e2ed607b5843 aw
+          cargo install --locked --git https://github.com/faberline/aw --rev ea9a77715ebe49ae7004569b38eab1d797d987cd aw
           aw security check --dir .
 
   test-workspace:
@@ -140,7 +140,7 @@ jobs:
           tool: cargo-llvm-cov@0.9.1
       - name: Measure coverage
         run: cargo llvm-cov --workspace --locked --json --summary-only --output-path target/coverage.json
-      - uses: faberline/aw/.github/actions/coverage@4418dec403edb539db4385418c78e2ed607b5843 # S8
+      - uses: faberline/aw/.github/actions/coverage@ea9a77715ebe49ae7004569b38eab1d797d987cd # S8
         with:
           summary: target/coverage.json
 
@@ -349,9 +349,9 @@ jobs:
       id-token: write
       contents: read
       packages: read
-    uses: faberline/aw/.github/workflows/gke-test.yml@4418dec403edb539db4385418c78e2ed607b5843
+    uses: faberline/aw/.github/workflows/gke-test.yml@ea9a77715ebe49ae7004569b38eab1d797d987cd
     with:
-      aw-ref: 4418dec403edb539db4385418c78e2ed607b5843
+      aw-ref: ea9a77715ebe49ae7004569b38eab1d797d987cd
       image: ${{ needs.e2e-resolve.outputs.image }}
       image-name: ghcr.io/faberline/relay
       namespace: relay
