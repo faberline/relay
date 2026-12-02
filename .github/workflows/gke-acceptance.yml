@@ -127,9 +127,9 @@ jobs:
       id-token: write
       contents: read
       packages: read
-    uses: faberline/aw/.github/workflows/gke-test.yml@4418dec403edb539db4385418c78e2ed607b5843
+    uses: faberline/aw/.github/workflows/gke-test.yml@ea9a77715ebe49ae7004569b38eab1d797d987cd
     with:
-      aw-ref: 4418dec403edb539db4385418c78e2ed607b5843
+      aw-ref: ea9a77715ebe49ae7004569b38eab1d797d987cd
       image: ${{ needs.identity.outputs.image }}
       image-name: ghcr.io/faberline/relay
       namespace: relay
