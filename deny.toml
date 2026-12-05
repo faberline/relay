@@ -143,4 +143,4 @@ external-default-features = "allow"
 unknown-registry = "deny"
 unknown-git = "deny"
 allow-registry = ["https://github.com/rust-lang/crates.io-index"]
-allow-git = ["https://github.com/faberline/core?tag=v0.5.1"]
+allow-git = ["https://github.com/faberline/core?tag=v0.6.2"]
