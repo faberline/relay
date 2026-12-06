@@ -29,19 +29,19 @@ relay-shared-kernel = { path = "crates/relay-shared-kernel" }
 relay-storage = { path = "crates/relay-storage" }
 
 # faberline/core building blocks.
-build-stamp = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-cli-std = { git = "https://github.com/faberline/core", tag = "v0.6.3", default-features = false }
-metrics-prometheus = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-openapi-codegen = { git = "https://github.com/faberline/core", tag = "v0.6.3", version = "0.5" }
-peer-tls = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-raft-core = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-raft-runtime = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-service-auth = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-service-backup = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-service-http = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-service-k8s = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-storage-durable = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
-transport-h2c = { git = "https://github.com/faberline/core", tag = "v0.6.3" }
+build-stamp = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+cli-std = { git = "https://github.com/faberline/core", tag = "v0.6.4", default-features = false }
+metrics-prometheus = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+openapi-codegen = { git = "https://github.com/faberline/core", tag = "v0.6.4", version = "0.5" }
+peer-tls = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+raft-core = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+raft-runtime = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+service-auth = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+service-backup = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+service-http = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+service-k8s = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+storage-durable = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
+transport-h2c = { git = "https://github.com/faberline/core", tag = "v0.6.4" }
 
 # Third-party. kube-rs versions mirror the other faberline users so the
 # lockfile stays single-versioned.
